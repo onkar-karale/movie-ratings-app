@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+/* Custom brand colours -> become classes: bg-gold, text-gold, text-brand, bg-brand ... */
+@theme {
+  --color-gold: #f5c518;
+  --color-brand: #5799ef;
+}
+
+body {
+  background: #121212;
+  color: #f1f1f1;
+}
